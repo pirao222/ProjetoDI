@@ -19,10 +19,10 @@ Boutique virtual multimarcas de alta relojoaria, desenvolvida com **HTML, CSS e 
 
 | Tecnologia | Uso |
 |---|---|
-| HTML5 | Estrutura semântica (`nav`, `main`, `section`, `article`, `footer`) |
-| CSS3 | Variáveis CSS, tema escuro, `position: sticky`, transições e responsividade |
-| JavaScript (ES6+) | DOM, eventos, template strings, `localStorage` e animação por rolagem |
-| Bootstrap 5.3.3 (CDN) | Grid, navbar, carrossel, offcanvas, modais e toast |
+| HTML | Estrutura semântica (`nav`, `main`, `section`, `article`, `footer`) |
+| CSS| Variáveis CSS, tema escuro, `position: sticky`, transições e responsividade |
+| JavaScript  | DOM, eventos, template strings, `localStorage` e animação por rolagem |
+| Bootstrap | Grid, navbar, carrossel, offcanvas, modais e toast |
 | SVG | Relógio vetorial desenhado à mão |
 
 ## Estrutura de arquivos
