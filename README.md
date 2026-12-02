@@ -2,18 +2,6 @@
 
 Boutique virtual multimarcas de alta relojoaria, desenvolvida com **HTML, CSS e JavaScript puro** (sem back-end). O projeto reúne um catálogo de 20 relógios de marcas internacionais, carrinho de compras, favoritos, modo escuro e uma animação interativa de um relógio "explodido" que reage à rolagem da página.
 
-Projeto da disciplina **Desenvolvimento de Interfaces (2/2026)**, CEUB.
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap_5.3-7952B3?logo=bootstrap&logoColor=white)
-
-<!--
-Adicione aqui uma captura de tela e o link da demonstração (GitHub Pages), por exemplo:
-![Prévia do site](img/preview.png)
-**Demonstração:** https://SEU-USUARIO.github.io/SEU-REPOSITORIO/
--->
 
 ## Funcionalidades
 
